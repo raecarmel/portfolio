@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -200,9 +200,11 @@
   .tools-title::before { content:''; flex:1; height:1px; background:var(--lavender-light); }
   .tools-title::after { content:''; flex:1; height:1px; background:var(--lavender-light); }
   .tools-logos { display:flex; flex-wrap: wrap; gap:10px; justify-content:center; }
-  .tool-logo { width: 90px; display:flex; justify-content: center; flex-direction:column; align-items:center; gap:8px; padding:14px 16px; border-radius:20px; background:var(--cream); border:1px solid var(--cream-dark); font-size:.72rem; color:var(--ink); transition:all .3s; min-width:80px; text-align:center; letter-spacing:.03em; }
+  .tool-logo { width: 110px; min-height:96px; display:flex; justify-content:flex-start; flex-direction:column; align-items:center; gap:6px; padding:10px 12px; border-radius:20px; background:var(--cream); border:1px solid var(--cream-dark); font-size:.72rem; color:var(--ink); transition:all .3s; min-width:80px; text-align:center; letter-spacing:.03em; }
   .tool-logo:hover { transform:translateY(-4px); box-shadow:0 10px 28px rgba(0,0,0,.08); border-color:var(--lavender); }
   .tool-logo img { width:50px; height:50px; flex-shrink:0; object-fit: contain; border-radius: 10px; }
+  .tool-logo .tool-logo-placeholder { width:50px; height:50px; flex-shrink:0; display:flex; align-items:center; justify-content:center; border-radius:10px; border:1px dashed var(--lavender); color:var(--lavender-deep); font-size:.62rem; letter-spacing:.04em; }
+  .tool-name { min-height:2.2em; display:flex; align-items:center; justify-content:center; line-height:1.15; }
   .skills-right-box { background:linear-gradient(135deg,var(--lavender-light),var(--rose-light)); border-radius:20px; padding:26px; border:1px solid rgba(201,191,224,.45); margin-bottom:20px; }
   .lang-row { display:flex; align-items:center; justify-content:space-between; margin-bottom:10px; }
   .lang-row:last-child { margin-bottom:0; }
@@ -495,6 +497,7 @@
       <div class="skill-category reveal">
         <div class="skill-cat-title">🎥 Video Editing</div>
         <div class="skill-pills">
+          <span class="skill-pill"><span class="pill-dot" style="background:var(--rose-deep)"></span>Podcast Editing</span>
           <span class="skill-pill"><span class="pill-dot" style="background:var(--rose-deep)"></span>Short-form Content</span>
           <span class="skill-pill"><span class="pill-dot" style="background:var(--rose-deep)"></span>Long-form Content</span>
           <span class="skill-pill"><span class="pill-dot" style="background:var(--rose-deep)"></span>Scene Transitions</span>
@@ -584,51 +587,63 @@
         <div class="tools-logos">
           <div class="tool-logo">
             <img src="https://upload.wikimedia.org/wikipedia/commons/c/cb/Adobe_After_Effects_CC_icon.svg" alt="After Effects">
-            After Effects
+            <span class="tool-name">After Effects</span>
           </div>
           <div class="tool-logo">
             <img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/capcut-icon.png" alt="CapCut"">
-            CapCut
+            <span class="tool-name">CapCut</span>
+          </div>
+          <div class="tool-logo">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYTtyJiIHlAG8g25g-bKq4CmnnaHv5VWbA3OpE6wfAew&amp;s=10" alt="Wondershare Filmora">
+            <span class="tool-name">Wondershare Filmora</span>
+          </div>
+          <div class="tool-logo">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-ibYQoqxJEN2r6PG5J58i5cAfMLbecC1GAbT2V8ybJA&amp;s=10" alt="DaVinci Resolve">
+            <span class="tool-name">DaVinci Resolve</span>
+          </div>
+          <div class="tool-logo">
+            <img src="https://static-cdn.descript.com/web/icons/favicon.svg" alt="Descript">
+            <span class="tool-name">Descript</span>
+          </div>
+          <div class="tool-logo">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIh_SRpxKsviswX-KdGpnM7eSERPxYQwM5n_XiD1by_A&amp;s=10" alt="ElevenLabs">
+            <span class="tool-name">ElevenLabs</span>
           </div>
           <div class="tool-logo">
             <img src="https://play-lh.googleusercontent.com/QhKa3YvEucCd51M0uiu4XYhYy1abr73sYb3cCXN9Uco7AY07LA4RRiCL7xSbeKjHXJA" alt="BandLab">
-            BandLab
+            <span class="tool-name">BandLab</span>
           </div>
           <div class="tool-logo">
             <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Audacity_Logo.svg/500px-Audacity_Logo.svg.png" alt="Audacity">
-            Audacity
+            <span class="tool-name">Audacity</span>
           </div>
           <div class="tool-logo">
             <img src="https://img.icons8.com/color/512/live2d-cubism.png" alt="Live2D">
-            Live2D
+            <span class="tool-name">Live2D</span>
           </div>
           <div class="tool-logo">
             <img src="https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHHFT949fUipzkiFOBH3fAiZZUCdYojwUyX2aTonS1aIwMrx6NUIsHfUHSLzjGJFxxo4K81Ei7WzcnqEk8W.MgwZKGOGyylNO5Zmpypx72dKW30JQijPB.R5zwcpxtBwH3OJlEQGtDjjqpeLMKnjHhi8-&format=source" alt="Canva">
-            Canva
+            <span class="tool-name">Canva</span>
           </div>
           <div class="tool-logo">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/1/12/Google_Drive_icon_%282020%29.svg" alt="Google Drive">
-            Google Drive
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Google_Favicon_2025.svg/960px-Google_Favicon_2025.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail&amp;_=20251015042304" alt="Google Workspace">
+            <span class="tool-name">Google Workspace</span>
           </div>
           <div class="tool-logo">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/9/9b/Google_Meet_icon_%282020%29.svg" alt="Google Meet">
-            Google Meet
+            <img style="border-radius:0;" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Microsoft_icon.svg/250px-Microsoft_icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail" alt="Microsoft 365">
+            <span class="tool-name">Microsoft 365</span>
           </div>
           <div class="tool-logo">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/0/01/Google_Docs_logo_%282014-2020%29.svg" alt="Google Docs">
-            Google Docs
-          </div>
-          <div class="tool-logo">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/3/30/Google_Sheets_logo_%282014-2020%29.svg" alt="Google Sheets">
-            Google Sheets
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrOleQl-nNiseI40ZI--MpBMtm1Ov7dwekBMIO_wojiK-H46P6Ml-ndD-G&amp;s=10" alt="Trello">
+            <span class="tool-name">Trello</span>
           </div>
           <div class="tool-logo">
           <a href="https://www.vecteezy.com/free-vector/discord"><img src="https://static.vecteezy.com/system/resources/previews/006/892/625/non_2x/discord-logo-icon-editorial-free-vector.jpg" alt="Discord"></a>
-            Discord
+            <span class="tool-name">Discord</span>
           </div>
           <div class="tool-logo">
-          <img src="https://s.yimg.com/ny/api/res/1.2/byp2BW8QuB_jw8FigeRcMQ--/YXBwaWQ9aGlnaGxhbmRlcjt3PTQyMDtoPTQyMA--/https://media.zenfs.com/en/globenewswire.com/b7392f358b77e9194a728b76258778b8" alt="Zoom">
-            Zoom
+          <img style="background:#fff;border-radius:12px;" src="https://1000logos.net/wp-content/uploads/2021/06/Zoom-Logo.jpg" alt="Zoom">
+            <span class="tool-name">Zoom</span>
           </div>
         </div>
       </div>
